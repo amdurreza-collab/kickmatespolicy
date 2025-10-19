@@ -1,0 +1,167 @@
+.intro-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.7); /* Optional dark background */
+  z-index: 9999;
+  visibility: visible;
+  opacity: 1;
+  transition: opacity 1s ease-out; /* Smooth fade-out effect */
+}
+
+.intro-gif {
+  max-width: 80%; /* Adjust the size of the GIF */
+  max-height: 80%;
+}
+
+.main-content {
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* Ensure main content fills the screen */
+}
+
+h1 {
+  font-size: 3rem;
+}
+
+.privacy-policy {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  /* margin: 20px; */
+  padding: 20px;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+h1 {
+  color: #2c3e50;
+  text-align: center;
+}
+
+h2 {
+  color: #34495e;
+  margin-top: 20px;
+}
+
+ul {
+  /* margin-left: 20px; */
+}
+
+li {
+  margin-bottom: 10px;
+  margin-left: -20px;
+}
+
+strong {
+  color: #2c3e50;
+}
+
+p {
+  margin-bottom: 20px;
+}
+.table-of-contents {
+  margin: 20px;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.content-card {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 15px 20px;
+  width: 300px;
+  font-size: 16px;
+  color: #333;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.content-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+}
+
+.content-index {
+  font-weight: bold;
+  color: #007bff;
+  margin-right: 5px;
+}
+.privacy-points {
+  margin: 20px auto;
+  max-width: 1000px;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  text-align: center;
+  font-size: 24px;
+  color: #191970;
+  margin-bottom: 30px;
+}
+
+.points-container {
+  display: block;  /* Change from grid to block to make each card take full width */
+}
+
+.point-card {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 15px 20px;
+  margin-bottom: 20px; /* Space between cards */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.point-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+}
+
+.point-title {
+  color: #191970;
+  font-size: 18px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.point-number {
+  background-color: #191970;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  margin-right: 10px;
+}
+
+.point-description {
+  color: #555;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
